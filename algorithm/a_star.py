@@ -15,7 +15,10 @@ class AStarSearch(BaseSearch):
             raise ValueError("Start or goal is invalid.")
 
         frontier = PriorityQueue()
-        frontier.push(0, start)
+        frontier.push(
+    manhattan_distance(start, goal),
+    start
+)
 
         came_from: Dict[Node, Optional[Node]] = {start: None}
         cost_so_far: Dict[Node, int] = {start: 0}
