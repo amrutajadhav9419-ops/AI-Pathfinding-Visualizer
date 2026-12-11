@@ -1,7 +1,7 @@
 
 from typing import Dict, List, Optional
 
-from algorithms.node import Node
+from algorithm.node import Node
 
 
 def reconstruct_path(
